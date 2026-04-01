@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, viewport-fit=cover">
+  <meta property="og:title" content="少数派·AI 周报">
+  <meta property="og:description" content="本周 AI 领域最核心的资讯速览">
+  <style>
+    :root { --bg-color: #121212; --text-color: #e0e0e0; --accent-color: #d8222d; --card-bg: #1e1e1e; --border-color: #333; --text-muted: #999; }
+    body { background-color: var(--bg-color); color: var(--text-color); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, sans-serif; line-height: 1.6; margin: 0; padding: 0; -webkit-text-size-adjust: 100%; }
+    .sspai-wrapper { display: flex; max-width: 1000px; margin: 0 auto; padding: 20px 15px; gap: 20px; align-items: flex-start; }
+    .main-content { flex: 1; min-width: 0; }
+    .sidebar { width: 280px; flex-shrink: 0; position: sticky; top: 20px; }
+    .toc-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 15px; }
+    .toc-card h3 { margin-top: 0; color: var(--accent-color); border-bottom: 1px solid var(--border-color); padding-bottom: 8px; font-size: 1.1em; }
+    .toc-card ul { list-style: none; padding: 0; margin: 0; }
+    .toc-card li { margin-bottom: 10px; }
+    .toc-card a { color: var(--text-color); text-decoration: none; font-size: 0.95em; }
+    h1 { color: #fff; border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; font-size: 1.5em; line-height: 1.4; }
+    h2 { color: var(--accent-color); margin-top: 30px; font-size: 1.3em; }
+    .intro { border-left: 4px solid var(--accent-color); color: var(--text-muted); background: var(--card-bg); padding: 12px; margin-bottom: 20px; border-radius: 4px; font-size: 0.95em; }
+    .news-item { margin-bottom: 40px; scroll-margin-top: 20px; }
+    .news-item h3 { color: #fff; font-size: 1.25em; margin-bottom: 10px; }
+    .news-image { max-width: 100%; border-radius: 8px; margin: 10px 0; border: 1px solid var(--border-color); display: block; }
+    .source-link a { color: var(--accent-color); text-decoration: none; font-weight: bold; font-size: 0.9em; }
+    .other-news { padding-left: 20px; }
+    .other-news li { margin-bottom: 12px; font-size: 0.95em; }
+    hr { border: 0; border-top: 1px solid var(--border-color); margin: 30px 0; }
+    
+    /* 深度适配移动端与微信内环境 */
+    @media screen and (max-width: 768px) {
+      .sspai-wrapper { flex-direction: column; padding: 15px 10px; }
+      .sidebar { width: 100%; position: static; order: -1; margin-bottom: 20px; }
+      .toc-card { padding: 15px; }
+      h1 { font-size: 1.3em; }
+      .news-item h3 { font-size: 1.15em; }
+    }
+    /* 隐藏微信内滚动条但保留滚动功能 */
+    ::-webkit-scrollbar { width: 4px; height: 4px; }
+    ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+  </style>
+</head>
+<body>
+  <div class="sspai-wrapper">
+    <div class="main-content">
+      <h1>少数派·AI 周报｜英伟达GTC引爆“AI智能体”浪潮，中国大模型公司集体爆发</h1>
+      <div class="intro"><p style="margin: 0;"><strong>导语：</strong>本周英伟达GTC大会成为全球焦点，CEO黄仁勋高调宣称OpenClaw是“下一个ChatGPT”，直接引爆中国AI概念股。与此同时，阿里巴巴、腾讯等巨头纷纷公布AI战略进展，行业竞争进入新阶段。</p></div>
+
+      <h2>🌟 焦点资讯</h2>
+      
+      <div class="news-item" id="news-1">
+        <h3>英伟达CEO盛赞OpenClaw，中国AI股应声大涨</h3>
+        <img src="https://image.cnbcfm.com/api/v1/image/108279135-17737747902026-03-17t190331z_1569419364_rc2i6kamf29y_rtrmadp_0_nvidia-gtc.jpeg?v=1773774953&w=1920&h=1080" alt="配图" class="news-image" />
+        <p>在英伟达GTC大会上，CEO黄仁勋称开源AI智能体框架OpenClaw是“下一个ChatGPT”，此言一出，中国AI概念股集体飙升。MiniMax和智谱AI（Zhipu）股价分别暴涨22%和14%，商汤科技也上涨2.43%。智谱AI上月刚发布了GLM-5开源大模型，在编码基准测试中性能接近Anthropic的Claude Opus 4.5。</p>
+        <p class="source-link">🔗 <a href="https://www.cnbc.com/2026/03/18/china-ai-zhipu-minimax-after-nvidia-jensen-huang-openclaw-comments.html" target="_blank">来源：CNBC</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-2">
+        <h3>阿里巴巴瞄准五年千亿美元AI营收目标</h3>
+        <img src="https://img.businessoffashion.com/resizer/v2/6QXY7AW55FE5TBS6J5ULMOTHJU.jpeg?auth=c3c76c728687ed03d216aabc323fe5a17e1ff5d999353d35843bdf9d556c3bf3&width=1440" alt="配图" class="news-image" />
+        <p>尽管最新财报显示利润下滑66%，但阿里巴巴集团设定了雄心勃勃的AI目标：计划在未来五年内将云和AI业务的年收入提升至1000亿美元。作为中国对AI技术投入最激进的公司，阿里已承诺投入超过530亿美元用于AI基础设施建设，并正努力将其电商、旅行服务与AI应用深度整合，打造一站式AI消费平台。</p>
+        <p class="source-link">🔗 <a href="https://www.businessoffashion.com/articles/technology/alibaba-targets-100-billion-of-ai-revenue-in-five-years" target="_blank">来源：The Business of Fashion</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-3">
+        <h3>京东启动全球最大具身智能数据采集计划</h3>
+        <p>京东宣布将建设全球规模最大、最全面的具身智能（Embodied Intelligence）数据采集中心，旨在解决机器人领域长期存在的“数据真空”问题。该计划将动员其庞大的物流和零售员工队伍，在真实世界场景中收集海量数据。例如，宿迁市民在超市购物或快递员配送过程中的记录，都将转化为训练机器人理解物理世界的宝贵数据，这对于训练机器人的“控制策略”至关重要。</p>
+        <p class="source-link">🔗 <a href="https://news.futunn.com/en/post/70242002/mobilizing-a-vast-workforce-to-participate-jdcom-aims-to-refine" target="_blank">来源：富途牛牛</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-4">
+        <h3>腾讯财报超预期，AI投入持续加码</h3>
+        <p>腾讯控股发布2025年第四季度财报，净利润同比增长13.5%至582.6亿元人民币，营收同比增长13%至1943.7亿元，连续第五个季度实现双位数增长，均超出市场预期。财报显示，腾讯正大力加强其人工智能布局，以在激烈的国内竞争中保持领先地位。此前有报道称，腾讯已将其AI智能体接入拥有10亿用户的微信平台。</p>
+        <p class="source-link">🔗 <a href="https://www.wsj.com/tech/ai/tencent-profit-beats-again-on-strong-gaming-marketing-revenue-1f63e845?gaa_at=eafs&gaa_n=AWEtsqe4bSAei9LLd3CWC9MXfOU8SFTSrW_JXKAypHsoKAsgZdjKBAqRZjxq&gaa_ts=69baa546&gaa_sig=55e7p30C6NaalrGZOw1vAx8n4LivXOI6pw0c0w20lO78jTTQraCMMjvKjeHcZ6HLcx2JNAAtuTjXLMUVNvHWaQ%3D%3D" target="_blank">来源：WSJ</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-5">
+        <h3>英伟达展示下一代Kyber架构，为AI推理时代铺路</h3>
+        <img src="https://image.cnbcfm.com/api/v1/image/108279129-1773774466063-gettyimages-2266555824-NVIDIA_GTC.jpeg?v=1774007143&w=1920&h=1080" alt="配图" class="news-image" />
+        <p>在GTC大会上，英伟达不仅聚焦于GPU，更展示了其面向未来的整体计算战略。黄仁勋预告了下一代名为Kyber的机架级架构，该设计将144个GPU垂直堆叠在计算托盘中，以提升密度并降低延迟。这一架构将应用于2027年推出的Vera Rubin Ultra系统。此举标志着英伟达正从单纯的GPU供应商，转向为“智能体AI”时代提供端到端解决方案的全栈式公司。</p>
+        <p class="source-link">🔗 <a href="https://www.cnbc.com/2026/03/20/nvidia-gtc-2026-agentic-ai-chips-tech-download.html" target="_blank">来源：CNBC</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-6">
+        <h3>LiblibAI推出专业AI视频创作平台LibTV</h3>
+        <img src="https://ai-bot.cn/wp-content/uploads/2026/03/LibTV-website.png" alt="配图" class="news-image" />
+        <p>国内知名AI模型社区LiblibAI正式推出其专业级AI视频创作平台LibTV。该平台创新性地采用了“双入口”系统，既面向专业影视创作者提供从剧本、分镜到成片的无限画布精细创作流程，也兼顾普通用户的简易操作需求。LibTV旨在成为当前市面上适配性极强的专业AI视频创作工具，为内容创作者提供强大支持。</p>
+        <p class="source-link">🔗 <a href="https://ai-bot.cn/sites/73776.html" target="_blank">来源：AI工具集</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-7">
+        <h3>制造业加速拥抱AI视觉，Cognex报告显示部署意愿高涨</h3>
+        <img src="https://cdn.kipost.net/news/photo/202603/336775_105051_1508.jpg" alt="配图" class="news-image" />
+        <p>全球工业机器视觉领导者Cognex发布报告称，制造商对AI视觉系统的期望正在转变，不再仅满足于高性能，还要求操作的简便性。报告显示，57%的受访制造商已在生产中使用AI视觉，另有30%计划近期部署。汽车行业、电子和物流行业是采用主力，AI视觉正帮助这些行业应对产品多样性、更严苛的公差和自动化升级的挑战。</p>
+        <p class="source-link">🔗 <a href="https://www.kipost.net/news/articleViewAmp.html?idxno=336775" target="_blank">来源：KIPOST</a></p>
+      </div>
+      <hr>
+
+      <div class="news-item" id="news-8">
+        <h3>西班牙公司Multiverse推动压缩AI模型主流化</h3>
+        <img src="https://techcrunch.com/wp-content/uploads/2026/03/CompactifAI-App-Multiverse-Computing.png?w=680" alt="配图" class="news-image" />
+        <p>西班牙量子计算公司Multiverse Computing正将其压缩AI模型技术推向主流市场。其最新模型HyperNova 60B 2602基于开源的gpt-oss-120b构建，声称能在编码等复杂多步任务中，以更低的成本提供比原始模型更快的响应速度。这种通过模型压缩来降低成本、提升效率的技术路径，为AI在企业级应用中的大规模落地提供了新的可能性。</p>
+        <p class="source-link">🔗 <a href="https://techcrunch.com/2026/03/19/multiverse-computing-pushes-its-compressed-ai-models-into-the-mainstream/" target="_blank">来源：TechCrunch</a></p>
+      </div>
+      <hr>
+
+      <h2>👀 看看就行的其他消息</h2>
+      <ul class="other-news">
+        <li><strong>OpenAI整合应用</strong>：OpenAI将把其网页浏览器、ChatGPT应用和Codex编程应用整合成一个桌面“超级应用”，以简化用户体验并聚焦核心业务。 <span class="source-link"><a href="https://www.cnbc.com/2026/03/20/nvidia-gtc-2026-agentic-ai-chips-tech-download.html" target="_blank">阅读</a></span></li>
+        <li><strong>神经符号AI新突破</strong>：研究指出，结合神经网络与符号逻辑的神经符号AI有望在大幅提升性能的同时，显著降低能源消耗，为AI硬件发展指明新方向。 <span class="source-link"><a href="https://techxplore.com/news/2026-03-neuro-ai-slash-energy.html" target="_blank">阅读</a></span></li>
+        <li><strong>制造业AI规模化困境</strong>：调查显示，尽管制造商在AI上的投入翻倍，但仅有37%的企业认为自己已做好将AI从试点项目规模化到生产的准备，凸显了“最后一公里”的挑战。 <span class="source-link"><a href="https://www.ien.com/artificial-intelligence/article/22962884/from-pilot-to-production-the-human-challenge-of-scaling-industrial-ai" target="_blank">阅读</a></span></li>
+        <li><strong>Fluke推AI新功能</strong>：工业设备公司Fluke为其产品增加了AI功能，允许技术人员通过语音生成工单，并能将复杂的手册即时转化为可操作的指导。 <span class="source-link"><a href="https://www.ien.com/artificial-intelligence/article/22962884/from-pilot-to-production-the-human-challenge-of-scaling-industrial-ai" target="_blank">阅读</a></span></li>
+        <li><strong>Anthropic遭五角大楼审查</strong>：美国国防部正考虑将AI公司Anthropic列为供应链风险，这一史无前例的举措可能迫使政府承包商停止使用其AI聊天机器人。 <span class="source-link"><a href="https://www.ien.com/artificial-intelligence/article/22962884/from-pilot-to-production-the-human-challenge-of-scaling-industrial-ai" target="_blank">阅读</a></span></li>
+        <li><strong>阿里云整合AI业务</strong>：阿里巴巴已将其AI业务整合至一个新的事业群“阿里通义大模型”，由CEO吴泽明亲自挂帅，显示出公司对AI战略的高度重视。 <span class="source-link"><a href="https://www.wsj.com/tech/ai/ai-tokens-productivity-d35c6bd8?gaa_at=eafs&gaa_n=AWEtsqcbCWcHavqtWBhfyCSFktekXEQLswhOF6j9S48xkelossmrRzceNwX9&gaa_ts=69ba0c72&gaa_sig=4O9DXZOUc5qrU1SLikVeTnJu4zmYI2682BVSr7-nmloc0T3QYn6USXxJnIJ6RzYD2wqHmeiyM5KS0PwQvkNEew%3D%3D" target="_blank">阅读</a></span></li>
+        <li><strong>中国批准采购英伟达H200</strong>：据WSJ报道，中国已批准购买英伟达的H200芯片，此举有助于缓解中美在AI芯片领域的紧张关系。 <span class="source-link"><a href="https://www.wsj.com/business/earnings/alibabas-profit-disappoints-but-ai-outlook-bright-6440b685" target="_blank">阅读</a></span></li>
+        <li><strong>Meta收购AI社交网络</strong>：Meta宣布收购名为Moltbook的AI智能体社交网络，进一步拓展其在AI社交领域的布局。 <span class="source-link"><a href="https://www.reuters.com/video/watch/idRW517618032026RP1/?chan=technology" target="_blank">阅读</a></span></li>
+        <li><strong>Oracle乐观看待AI前景</strong>：甲骨文公司表示，AI热潮至少会持续到2027年，并预计其强劲的AI相关业务将推动公司业绩增长。 <span class="source-link"><a href="https://www.reuters.com/video/watch/idRW517618032026RP1/?chan=technology" target="_blank">阅读</a></span></li>
+        <li><strong>美妆巨头押注AI</strong>：欧莱雅宣布与英伟达合作，利用AI辅助产品开发。然而，整个美妆行业仍在努力将AI的 hype 转化为实际的销售增长。 <span class="source-link"><a href="https://www.businessoffashion.com/articles/beauty/beauty-ai-loreal-nvidia-estee-lauder-microsoft-google-unilever/" target="_blank">阅读</a></span></li>
+      </ul>
+    </div>
+
+    <div class="sidebar">
+      <div class="toc-card">
+        <h3>📰 本期速览</h3>
+        <ul>
+          <li><a href="#news-1">英伟达CEO盛赞OpenClaw，中国AI股应声大涨</a></li>
+          <li><a href="#news-2">阿里巴巴瞄准五年千亿美元AI营收目标</a></li>
+          <li><a href="#news-3">京东启动全球最大具身智能数据采集计划</a></li>
+          <li><a href="#news-4">腾讯财报超预期，AI投入持续加码</a></li>
+          <li><a href="#news-5">英伟达展示下一代Kyber架构，为AI推理时代铺路</a></li>
+          <li><a href="#news-6">LiblibAI推出专业AI视频创作平台LibTV</a></li>
+          <li><a href="#news-7">制造业加速拥抱AI视觉，Cognex报告显示部署意愿高涨</a></li>
+          <li><a href="#news-8">西班牙公司Multiverse推动压缩AI模型主流化</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
